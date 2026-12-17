@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">妖弓</title>
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffad36"/>
+      <stop offset=".24" stop-color="#f4641d"/>
+      <stop offset=".42" stop-color="#bf3217"/>
+      <stop offset=".6" stop-color="#571524"/>
+      <stop offset=".8" stop-color="#200d19"/>
+      <stop offset="1" stop-color="#090610"/>
+    </linearGradient>
+
+    <!-- One compound silhouette per character keeps the ink continuous at joins. -->
+    <path id="yao" d="
+      M180 50 Q194 22 225 34 C261 46 272 73 254 107
+      C227 161 173 224 135 296
+      Q129 307 145 309
+      C211 317 284 334 298 380
+      Q309 418 286 442 Q273 453 256 436
+      C218 388 170 346 112 350
+      Q78 359 65 338 Q46 308 63 286
+      C115 216 147 121 180 50 Z
+
+      M252 163 C271 144 316 159 327 189
+      Q333 205 321 241
+      C285 358 189 473 65 511
+      Q33 519 42 491 Q48 470 80 446
+      C176 375 241 262 252 163 Z
+
+      M38 229 Q59 232 92 223
+      C163 204 267 192 343 157
+      Q370 144 389 125
+      C383 151 365 174 330 190
+      C255 222 154 250 80 290
+      Q55 302 38 274 Q23 246 38 229 Z
+
+      M550 38 Q576 20 610 47 Q653 86 617 101
+      C552 127 450 146 399 145
+      Q378 144 358 159 Q361 140 389 123
+      C443 101 504 70 550 38 Z
+
+      M352 223 Q354 242 392 234
+      C480 215 558 209 612 191
+      Q659 177 690 209 Q710 234 673 236
+      C574 230 466 253 388 286
+      Q360 299 344 275 Q332 253 352 223 Z
+
+      M439 120 Q465 94 524 118 Q554 131 547 170
+      C542 338 459 482 310 539
+      Q270 553 267 530 Q266 513 296 489
+      C412 394 454 262 439 120 Z
+
+      M486 227 Q511 217 535 249
+      C586 326 653 408 751 455
+      Q779 470 744 478 Q639 498 606 458
+      C552 397 535 307 486 227 Z"/>
+
+    <path id="gong" d="
+      M423 516 Q456 534 525 509
+      C625 491 736 465 796 435
+      Q827 418 860 437 Q915 467 896 502
+      C864 538 862 560 822 580
+      Q797 592 731 573
+      C775 558 781 538 793 488
+      C708 508 591 540 514 577
+      Q481 589 454 560 Q430 542 423 516 Z
+
+      M467 631 C537 626 678 581 765 557
+      Q823 543 855 574 Q875 596 837 598
+      C720 602 584 653 501 679
+      Q463 682 467 631 Z
+
+      M437 595 C465 621 502 606 526 641 Q540 660 526 682
+      Q501 718 483 756
+      C596 705 772 672 855 635
+      Q892 618 921 636 C950 651 986 677 970 711
+      C943 772 953 887 863 967
+      Q824 1001 794 973
+      C748 927 667 878 597 839
+      Q745 880 797 865
+      Q838 827 851 698
+      C715 724 528 785 444 831
+      Q407 852 381 813 Q357 777 383 748
+      Q455 648 437 595 Z"/>
+
+    <g id="lettering">
+      <use xlink:href="#yao" transform="translate(21 0) scale(.79 1)"/>
+      <use xlink:href="#gong" transform="translate(176 0) scale(.82 1)"/>
+    </g>
+  </defs>
+
+  <use xlink:href="#lettering" fill="#fff8df" stroke="#fff8df" stroke-width="17"
+       stroke-linejoin="round" opacity=".82"/>
+  <use xlink:href="#lettering" fill="#451622" stroke="#451622" stroke-width="5" stroke-linejoin="round"/>
+  <use xlink:href="#lettering" fill="url(#ink)"/>
+</svg>
